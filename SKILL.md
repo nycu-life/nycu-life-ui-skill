@@ -27,7 +27,7 @@ Create warm, clear, connected campus experiences with the official NYCU LIFE ide
 ## Non-negotiable brand decisions
 
 - Preserve official Logo Blue `#0922E7` for brand marks.
-- Use Action Blue `#0045F2` for primary light-theme controls; do not replace Logo Blue with it inside logo files.
+- Use Action Blue `#2563EB` (dark theme `#60A5FA`) for primary controls; do not replace Logo Blue with it inside logo files.
 - Use green and orange for category distinction or focused emphasis, not general decoration.
 - Prefer clear hierarchy, generous whitespace, rounded geometry, and direct language.
 - Use the fox/book/C-tail/pencil story only when it helps users understand the identity; do not turn the mark into an unapproved mascot illustration.

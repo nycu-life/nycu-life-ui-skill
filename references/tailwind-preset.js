@@ -1,4 +1,4 @@
-/** Generated from references/tokens.json v2.0.0. Do not edit by hand. */
+/** Generated from references/tokens.json v3.0.0. Do not edit by hand. */
 const tokens = require('./tokens.json');
 
 const kebab = (value) => value

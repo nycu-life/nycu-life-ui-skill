@@ -28,7 +28,7 @@ function setTheme(theme, persist = true) {
   });
   themeToggle?.setAttribute('aria-pressed', String(theme === 'dark'));
   themeToggle?.setAttribute('aria-label', theme === 'dark' ? '切換淺色模式' : '切換深色模式');
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#000000' : '#0922E7');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#121416' : '#0922E7');
   if (persist) localStorage.setItem('nycu-life-theme', theme);
 }
 

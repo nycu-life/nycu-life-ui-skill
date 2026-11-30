@@ -10,7 +10,7 @@ The system separates two blues that previously drifted across assets:
 |---|---:|---|
 | Logo Blue | `#0922E7` | Official logo geometry and brand-led surfaces |
 | Logo Dark Background | `#1B41C5` | Required dark-mode background behind white logo assets |
-| Action Blue | `#0045F2` | Primary light-theme controls and interactive emphasis |
+| Action Blue | `#2563EB` | Primary light-theme controls and interactive emphasis (dark theme: `#60A5FA` with `#0F172A` text) |
 
 Do not recolor an official SVG to switch between these roles.
 
@@ -33,7 +33,7 @@ Prefer these roles in product code:
 
 Each role has an explicit light and dark value. Use primitives only when defining or extending semantic roles.
 
-The dark theme uses true black `#000000` for both canvas and primary surface. Raised and soft surfaces use restrained neutral grays; blue remains reserved for brand and interaction roles. The site footer uses the same semantic surface as the page, so it is white in light mode and black in dark mode.
+The palette follows NYCozU (coz.aa.nycu.edu.tw): Tailwind slate neutrals and blue actions. The dark theme uses `#121416` for canvas and primary surface, `#191B1F` for raised and soft surfaces, and `#25272D` borders; blue remains reserved for brand and interaction roles. The site footer uses the same semantic surface as the page, so it is white in light mode and black in dark mode.
 
 Disabled controls use dedicated surface/text roles and still meet 4.5:1 in this system, even though WCAG exempts inactive controls. Never reuse disabled roles for ordinary status or supporting text.
 
